@@ -6,7 +6,7 @@
 
 <a href="https://github.com/PSNarayananmc"><img src="https://img.shields.io/badge/GitHub-PSNarayananmc-111827?style=for-the-badge&logo=github" alt="GitHub" /></a>
 <a href="https://www.linkedin.com/in/ps-narayanan-b3965443b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-<a href="https://www.youtube.com/@WakarimasenYT"><img src="https://img.shields.io/badge/YouTube-WakarimasenYT-FF0033?style=for-the-badge&logo=youtube" alt="YouTube" /></a>
+<a href="https://www.youtube.com/@FerricBuddy"><img src="https://img.shields.io/badge/YouTube-FerricBuddy-FF0033?style=for-the-badge&logo=youtube" alt="YouTube" /></a>
 
 <br/>
 
