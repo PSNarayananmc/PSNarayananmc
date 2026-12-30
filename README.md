@@ -27,6 +27,17 @@ I enjoy turning ideas into working projects, investigating tricky bugs, and cont
 - 🌱 Continuously learning across programming languages and platforms.
 - 🤝 Open to meaningful open-source collaboration.
 
+## Open-source milestone: invariants
+
+I built and published **[invariants](https://github.com/PSNarayananmc/invariants)**, a semantic invariant checker that helps catch bugs ordinary TypeScript checks can miss, including currency-unit mix-ups, time-unit mistakes, timezone issues, and missing multi-tenant filters.
+
+- Published as a [GitHub Marketplace Action](https://github.com/marketplace/actions/invariants-semantic-guard).
+- Independently discovered and assessed by the M8ven Trust Index.
+- Claimed the project listing and completed publisher verification.
+- Responded to the assessment by adding explicit MCP tool behavior annotations and merging the fix into the main branch.
+
+This is an ongoing project: I’m continuing to review findings, improve the code, and validate changes through CI.
+
 ## Selected projects
 
 <div align="center">
